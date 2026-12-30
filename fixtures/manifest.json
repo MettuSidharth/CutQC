@@ -1,0 +1,155 @@
+[
+  {
+    "id": "clean",
+    "title": "Clean export",
+    "truth": [],
+    "intent": [],
+    "filename": "clean.mp4"
+  },
+  {
+    "id": "export_faults",
+    "title": "Interrupted render",
+    "truth": [
+      {
+        "kind": "black",
+        "start": 2,
+        "end": 3.4
+      },
+      {
+        "kind": "freeze",
+        "start": 5,
+        "end": 6.5
+      },
+      {
+        "kind": "silence",
+        "start": 3.6,
+        "end": 4.6
+      }
+    ],
+    "intent": [],
+    "filename": "export_faults.mp4"
+  },
+  {
+    "id": "audio_dropout",
+    "title": "Audio-channel failure",
+    "truth": [
+      {
+        "kind": "left_dropout",
+        "start": 1,
+        "end": 2.5
+      },
+      {
+        "kind": "right_dropout",
+        "start": 3,
+        "end": 4.2
+      },
+      {
+        "kind": "silence",
+        "start": 5.2,
+        "end": 6.5
+      }
+    ],
+    "intent": [],
+    "filename": "audio_dropout.mp4"
+  },
+  {
+    "id": "editorial",
+    "title": "Intentional title and fade",
+    "truth": [],
+    "intent": [
+      {
+        "kind": "black",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "kind": "silence",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "kind": "freeze",
+        "start": 2,
+        "end": 3.4
+      }
+    ],
+    "filename": "editorial.mp4"
+  },
+  {
+    "id": "mixed",
+    "title": "Mixed creative and export faults",
+    "truth": [
+      {
+        "kind": "black",
+        "start": 3,
+        "end": 4.2
+      },
+      {
+        "kind": "freeze",
+        "start": 5,
+        "end": 6.5
+      },
+      {
+        "kind": "left_dropout",
+        "start": 6.5,
+        "end": 7.6
+      }
+    ],
+    "intent": [
+      {
+        "kind": "black",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "kind": "silence",
+        "start": 0,
+        "end": 0.8
+      }
+    ],
+    "filename": "mixed.mp4"
+  },
+  {
+    "id": "brief_fault",
+    "title": "Brief but unacceptable glitch",
+    "truth": [
+      {
+        "kind": "black",
+        "start": 3,
+        "end": 3.32
+      },
+      {
+        "kind": "silence",
+        "start": 3,
+        "end": 3.32
+      }
+    ],
+    "intent": [],
+    "filename": "brief_fault.mp4"
+  },
+  {
+    "id": "unknown_intent",
+    "title": "Undeclared intentional still",
+    "truth": [],
+    "intent": [],
+    "filename": "unknown_intent.mp4"
+  },
+  {
+    "id": "trailing",
+    "title": "End-of-export interruption",
+    "truth": [
+      {
+        "kind": "freeze",
+        "start": 6.2,
+        "end": 8
+      },
+      {
+        "kind": "silence",
+        "start": 6.6,
+        "end": 8
+      }
+    ],
+    "intent": [],
+    "filename": "trailing.mp4"
+  }
+]

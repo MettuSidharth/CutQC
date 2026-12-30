@@ -1,0 +1,38 @@
+Observed Windows native verification
+
+Command:
+python -B -c "import sys,unittest; sys.path.insert(0,'tests'); suite=unittest.TestSuite([unittest.defaultTestLoader.loadTestsFromName('test_cutqc.IntervalTests'),unittest.defaultTestLoader.loadTestsFromName('test_windows_native.NativeTests')]); result=unittest.TextTestRunner(verbosity=2).run(suite); sys.exit(not result.wasSuccessful())"
+
+Output:
+test_declared_only_removes_overlap (test_cutqc.IntervalTests.test_declared_only_removes_overlap) ... ok
+test_intersection (test_cutqc.IntervalTests.test_intersection) ... ok
+test_invalid_metadata (test_cutqc.IntervalTests.test_invalid_metadata) ... ok
+test_kind_isolation (test_cutqc.IntervalTests.test_kind_isolation) ... ok
+test_one_to_one_matching (test_cutqc.IntervalTests.test_one_to_one_matching) ... ok
+test_open_ended_detectors (test_cutqc.IntervalTests.test_open_ended_detectors) ... ok
+test_short_fault_tradeoff (test_cutqc.IntervalTests.test_short_fault_tradeoff) ... ok
+test_subtract_partial (test_cutqc.IntervalTests.test_subtract_partial) ... ok
+test_channel_partition (test_windows_native.NativeTests.test_channel_partition) ... ok
+test_clean_and_trailing (test_windows_native.NativeTests.test_clean_and_trailing) ... ok
+test_complete_benchmark (test_windows_native.NativeTests.test_complete_benchmark) ... ok
+test_declared_intent_toggle (test_windows_native.NativeTests.test_declared_intent_toggle) ... ok
+test_native_benchmark_endpoint (test_windows_native.NativeTests.test_native_benchmark_endpoint) ... ok
+test_no_arbitrary_path_or_external_origin (test_windows_native.NativeTests.test_no_arbitrary_path_or_external_origin) ... ok
+test_no_fixture_regeneration (test_windows_native.NativeTests.test_no_fixture_regeneration) ... ok
+test_page_and_live_analysis (test_windows_native.NativeTests.test_page_and_live_analysis) ... ok
+test_range_seeking (test_windows_native.NativeTests.test_range_seeking) ... ok
+test_reject_nonmedia (test_windows_native.NativeTests.test_reject_nonmedia) ... ok
+test_short_fault_preserved_in_baseline (test_windows_native.NativeTests.test_short_fault_preserved_in_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 21.756s
+
+OK
+Exit code 0.
+
+Independent CLI benchmark: python -B cutqc_windows.py --benchmark
+Exit code 0. Complete actual JSON retained in windows_native_benchmark.json.
+Observed server entry point printed:
+Computing native benchmark from eight existing fixtures...
+Windows Media Foundation (OpenCV CAP_MSMF): http://127.0.0.1:8793/
+The test suite also exercised the local HTTP endpoints in-process; separate sandboxed cross-process HTTP connection timed out. Browser check pending by root.
